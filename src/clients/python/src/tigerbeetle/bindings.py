@@ -258,6 +258,7 @@ class CreateTransfersResult:
 
 @dataclass
 class AccountFilter:
+    limit: int
     account_id: int = 0
     user_data_128: int = 0
     user_data_64: int = 0
@@ -265,7 +266,6 @@ class AccountFilter:
     code: int = 0
     timestamp_min: int = 0
     timestamp_max: int = 0
-    limit: int = 0
     flags: AccountFilterFlags = AccountFilterFlags.NONE
 
 
@@ -280,6 +280,7 @@ class AccountBalance:
 
 @dataclass
 class QueryFilter:
+    limit: int
     user_data_128: int = 0
     user_data_64: int = 0
     user_data_32: int = 0
@@ -287,7 +288,6 @@ class QueryFilter:
     code: int = 0
     timestamp_min: int = 0
     timestamp_max: int = 0
-    limit: int = 0
     flags: QueryFilterFlags = QueryFilterFlags.NONE
 
 
